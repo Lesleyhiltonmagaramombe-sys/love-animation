@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Tryphine ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Particle canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Floating hearts layer -->
+    <div id="heartsLayer"></div>
+
+    <!-- Cinematic intro overlay -->
+    <div id="introOverlay">
+        <div id="introText">For Tryphine...</div>
+    </div>
+
+    <!-- Main content -->
+    <div class="container" id="mainContent">
+
+        <!-- Top tagline -->
+        <div class="from-tag">a message from Lesley 💌</div>
+
+        <!-- Title -->
+        <h1 class="title">
+            Good Morning,<br>
+            <span class="name-highlight">Tryphine</span> ✨
+        </h1>
+
+        <!-- Divider -->
+        <div class="divider">
+            <span class="divider-heart">♥</span>
+        </div>
+
+        <!-- Subtitle -->
+        <p class="subtitle">
+            Before the world gets loud today,<br>
+            I wanted you to see this first.
+        </p>
+
+        <!-- Button -->
+        <button id="openBtn" onclick="revealMessage()">
+            <span class="btn-text">Open Your Message</span>
+            <span class="btn-icon">💌</span>
+        </button>
+
+        <!-- Hidden message -->
+        <div id="messageBox" class="message-box hidden">
+            <div class="message-inner">
+                <div class="quote-mark">"</div>
+                <p class="message-text">
+                    You are the kind of person who makes ordinary days feel like something worth remembering.
+                    Your smile, your warmth, the way you carry yourself — it doesn't go unnoticed, Tryphine.
+                    Today, may every moment return that energy back to you a hundred times over.
+                    You are deeply, genuinely loved. Ndozvandakaitira macomputer izvi mfana..
+                </p>
+                <div class="message-signature">— Lesley ❤️</div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer-note">Have the most beautiful day 🌸</div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
